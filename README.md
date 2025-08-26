@@ -30,7 +30,7 @@
 ## 📫 Contact
 - GitHub: [@iarthomas](https://github.com/iarthomas)  
 - Email: thomas.aguilera@ug.uchile.cl
-- LinkedIn: [Tu LinkedIn](https://www.linkedin.com/in/TU-USUARIO-LINKEDIN)  
+- LinkedIn: [Thomas Aguilera](https://www.linkedin.com/in/thomas-aguilera-343982292/)  
 
 ---
 ✨ *“Data + energía para cambiar el mundo”* ✨
