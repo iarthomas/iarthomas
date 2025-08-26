@@ -1,4 +1,4 @@
-# Hey 👋, I'm iarthomas!
+# Holaa 👋, me llamo Thomas!
 
 [![GitHub followers](https://img.shields.io/github/followers/iarthomas?label=Follow&style=social)](https://github.com/iarthomas)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/thomas-aguilera-343982292/)
@@ -6,7 +6,7 @@
 ---
 
 ## 🚀 About Me
-- 🎓 Tesista de **Ingeniería Civil Eléctrica** y **Magíster en Ciencia de Datos** en la **Universidad de Chile**.  
+- 🎓 Estudiante de **Ingeniería Civil Eléctrica** y **Magíster en Ciencia de Datos** en la **Universidad de Chile**.  
 - 🤖 Apasionado por **Deep Learning aplicado a imágenes médicas 3D** (nnU-Net, SwinUNETR, MONAI).  
 - ⚡ Experiencia en **microredes eléctricas**, control predictivo y resiliencia ante ciberataques.  
 - 🌍 Amante de la ciencia, la tecnología y los viajes.  
@@ -33,4 +33,4 @@
 - LinkedIn: [Thomas Aguilera](https://www.linkedin.com/in/thomas-aguilera-343982292/)  
 
 ---
-✨ *“Data + energía para cambiar el mundo”* ✨
+ *“:^)”* 
